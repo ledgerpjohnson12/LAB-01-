@@ -123,11 +123,11 @@ visitors %>%
 *How many attractions had between 50,000 and 100,000 visitors in 2022?*
 
 ```{r Ex_f}
-#visitors %>% 
-#  ____(
-#    ______,
-#    ______ ) %>%
-#  count()
+visitors %>% 
+  filter(
+    n_2022<100000,
+    n_2022>50000 ) %>%
+  count()
 ```
 
 ### Exercise g.
@@ -135,9 +135,9 @@ visitors %>%
 *How many regions have more than 50 tourist attraction in the data set? (Hint: You will need to tabulate the data before filtering.)*
 
 ```{r Ex_g}
-#visitors %>% 
-#  _____(region) %>%
-#  filter(______)
+visitors %>% 
+  count(region) %>%
+  filter(n>50)
 ```
 
 # Summarising Data
